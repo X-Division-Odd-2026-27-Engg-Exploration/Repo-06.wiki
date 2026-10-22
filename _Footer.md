@@ -1,64 +1,10 @@
-import pandas as pd
-
-# Define the morphological chart data for the dry fruit dispenser
-data = {
-    "Sub-Function / Feature": [
-        "1. Storage & Feeding Mechanism",
-        "2. Metering / Portioning",
-        "3. Dispensing Actuation",
-        "4. Anti-Jam / Clump Prevention",
-        "5. User Interface & Control",
-        "6. Power Source",
-        "7. Housing / Container Material",
-        "8. Preservation / Freshness"
-    ],
-    "Option 1": [
-        "Vertical Gravity Feed (Funnel)",
-        "Volume-based Cup / Rotary Pocket",
-        "Servo Motor Push/Pull Gate",
-        "Vibration Motor / Agitator",
-        "Digital Touchscreen / LCD",
-        "AC Wall Adapter",
-        "Transparent Tritan / BPA-Free Plastic",
-        "Silicone Gasket Seal"
-    ],
-    "Option 2": [
-        "Rotating Carousel / Wheel",
-        "Weight-based (Load Cell / Scale)",
-        "Stepper Motor Auger Drive",
-        "Internal Rotating Paddle",
-        "Physical Portion Buttons (10g, 25g)",
-        "Rechargeable Lithium Battery",
-        "Stainless Steel + Glass Window",
-        "Integrated Desiccant Holder"
-    ],
-    "Option 3": [
-        "Horizontal Screw / Spiral Auger",
-        "Time-based Shutter / Valve",
-        "Manual Push Lever / Crank",
-        "Anti-Stick Silicone Lining",
-        "Rotary Dial / Knob",
-        "AA / AAA Batteries",
-        "Bamboo / Eco-Wood Exterior",
-        "Vacuum Seal Module"
-    ],
-    "Option 4": [
-        "Multi-Chamber Compartments",
-        "Optical / Infrared Particle Counting",
-        "Solenoid Flap Valve",
-        "Air Puff / Pneumatic Pulse",
-        "Smartphone App / Bluetooth",
-        "USB-C Power Supply",
-        "Opaque ABS Plastic",
-        "UV-C Disinfection Light"
-    ]
-}
-
-# Convert dictionary into a pandas DataFrame
-df = pd.DataFrame(data)
-
-# Save the DataFrame as an Excel file
-output_file = "morphological_chart.xlsx"
-df.to_excel(output_file, index=False)
-
-print(f"Morphological chart successfully generated and saved as '{output_file}'!")
+| Sub-Function / Feature | Option 1 | Option 2 | Option 3 | Option 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Storage & Feeding Mechanism** | Vertical Gravity Feed (Funnel) | Rotating Carousel / Wheel | Horizontal Screw / Spiral Auger | Multi-Chamber Compartments |
+| **2. Metering / Portioning** | Volume-based Cup / Rotary Pocket | Weight-based (Load Cell / Scale) | Time-based Shutter / Valve | Optical / Infrared Particle Counting |
+| **3. Dispensing Actuation** | Servo Motor Push/Pull Gate | Stepper Motor Auger Drive | Manual Push Lever / Crank | Solenoid Flap Valve |
+| **4. Anti-Jam / Clump Prevention** | Vibration Motor / Agitator | Internal Rotating Paddle | Anti-Stick Silicone Lining | Air Puff / Pneumatic Pulse |
+| **5. User Interface & Control** | Digital Touchscreen / LCD | Physical Portion Buttons (10g, 25g) | Rotary Dial / Knob | Smartphone App / Bluetooth |
+| **6. Power Source** | AC Wall Adapter | Rechargeable Lithium Battery | AA / AAA Batteries | USB-C Power Supply |
+| **7. Housing / Container Material** | Transparent Tritan / BPA-Free Plastic | Stainless Steel + Glass Window | Bamboo / Eco-Wood Exterior | Opaque ABS Plastic |
+| **8. Preservation / Freshness** | Silicone Gasket Seal | Integrated Desiccant Holder | Vacuum Seal Module | UV-C Disinfection Light |
