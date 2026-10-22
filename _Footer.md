@@ -1,119 +1,64 @@
-4.3 Morphological Chart
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Morphological Chart - Dry Fruit Dispenser</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-        h2 {
-            text-align: center;
-            color: #2c3e50;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-            background-color: #ffffff;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        th, td {
-            border: 1px solid #dddddd;
-            padding: 12px;
-            text-align: left;
-        }
-        th {
-            background-color: #2c3e50;
-            color: white;
-        }
-        tr:nth-child(even) {
-            background-color: #f2f2f2;
-        }
-        .feature-col {
-            font-weight: bold;
-            background-color: #eaedd0;
-        }
-    </style>
-</head>
-<body>
+import pandas as pd
 
-    <h2>Morphological Chart: Dry Fruit Dispenser</h2>
+# Define the morphological chart data for the dry fruit dispenser
+data = {
+    "Sub-Function / Feature": [
+        "1. Storage & Feeding Mechanism",
+        "2. Metering / Portioning",
+        "3. Dispensing Actuation",
+        "4. Anti-Jam / Clump Prevention",
+        "5. User Interface & Control",
+        "6. Power Source",
+        "7. Housing / Container Material",
+        "8. Preservation / Freshness"
+    ],
+    "Option 1": [
+        "Vertical Gravity Feed (Funnel)",
+        "Volume-based Cup / Rotary Pocket",
+        "Servo Motor Push/Pull Gate",
+        "Vibration Motor / Agitator",
+        "Digital Touchscreen / LCD",
+        "AC Wall Adapter",
+        "Transparent Tritan / BPA-Free Plastic",
+        "Silicone Gasket Seal"
+    ],
+    "Option 2": [
+        "Rotating Carousel / Wheel",
+        "Weight-based (Load Cell / Scale)",
+        "Stepper Motor Auger Drive",
+        "Internal Rotating Paddle",
+        "Physical Portion Buttons (10g, 25g)",
+        "Rechargeable Lithium Battery",
+        "Stainless Steel + Glass Window",
+        "Integrated Desiccant Holder"
+    ],
+    "Option 3": [
+        "Horizontal Screw / Spiral Auger",
+        "Time-based Shutter / Valve",
+        "Manual Push Lever / Crank",
+        "Anti-Stick Silicone Lining",
+        "Rotary Dial / Knob",
+        "AA / AAA Batteries",
+        "Bamboo / Eco-Wood Exterior",
+        "Vacuum Seal Module"
+    ],
+    "Option 4": [
+        "Multi-Chamber Compartments",
+        "Optical / Infrared Particle Counting",
+        "Solenoid Flap Valve",
+        "Air Puff / Pneumatic Pulse",
+        "Smartphone App / Bluetooth",
+        "USB-C Power Supply",
+        "Opaque ABS Plastic",
+        "UV-C Disinfection Light"
+    ]
+}
 
-    <table>
-        <thead>
-            <tr>
-                <th>Sub-Function / Feature</th>
-                <th>Option 1</th>
-                <th>Option 2</th>
-                <th>Option 3</th>
-                <th>Option 4</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td class="feature-col">1. Storage & Feeding Mechanism</td>
-                <td>Vertical Gravity Feed (Funnel)</td>
-                <td>Rotating Carousel / Wheel</td>
-                <td>Horizontal Screw / Spiral Auger</td>
-                <td>Multi-Chamber Compartments</td>
-            </tr>
-            <tr>
-                <td class="feature-col">2. Metering / Portioning</td>
-                <td>Volume-based Cup / Rotary Pocket</td>
-                <td>Weight-based (Load Cell / Scale)</td>
-                <td>Time-based Shutter / Valve</td>
-                <td>Optical / Infrared Particle Counting</td>
-            </tr>
-            <tr>
-                <td class="feature-col">3. Dispensing Actuation</td>
-                <td>Servo Motor Push/Pull Gate</td>
-                <td>Stepper Motor Auger Drive</td>
-                <td>Manual Push Lever / Crank</td>
-                <td>Solenoid Flap Valve</td>
-            </tr>
-            <tr>
-                <td class="feature-col">4. Anti-Jam / Clump Prevention</td>
-                <td>Vibration Motor / Agitator</td>
-                <td>Internal Rotating Paddle</td>
-                <td>Anti-Stick Silicone Lining</td>
-                <td>Air Puff / Pneumatic Pulse</td>
-            </tr>
-            <tr>
-                <td class="feature-col">5. User Interface & Control</td>
-                <td>Digital Touchscreen / LCD</td>
-                <td>Physical Portion Buttons (10g, 25g)</td>
-                <td>Rotary Dial / Knob</td>
-                <td>Smartphone App / Bluetooth</td>
-            </tr>
-            <tr>
-                <td class="feature-col">6. Power Source</td>
-                <td>AC Wall Adapter</td>
-                <td>Rechargeable Lithium Battery</td>
-                <td>AA / AAA Batteries</td>
-                <td>USB-C Power Supply</td>
-            </tr>
-            <tr>
-                <td class="feature-col">7. Housing / Container Material</td>
-                <td>Transparent Tritan / BPA-Free Plastic</td>
-                <td>Stainless Steel + Glass Window</td>
-                <td>Bamboo / Eco-Wood Exterior</td>
-                <td>Opaque ABS Plastic</td>
-            </tr>
-            <tr>
-                <td class="feature-col">8. Preservation / Freshness</td>
-                <td>Silicone Gasket Seal</td>
-                <td>Integrated Desiccant Holder</td>
-                <td>Vacuum Seal Module</td>
-                <td>UV-C Disinfection Light</td>
-            </tr>
-        </tbody>
-    </table>
+# Convert dictionary into a pandas DataFrame
+df = pd.DataFrame(data)
 
-</body>
-</html>
+# Save the DataFrame as an Excel file
+output_file = "morphological_chart.xlsx"
+df.to_excel(output_file, index=False)
+
+print(f"Morphological chart successfully generated and saved as '{output_file}'!")
