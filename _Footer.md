@@ -1,4 +1,4 @@
-## 4.2 Function Tree 
+# 4.2 Function Tree 
 ```mermaid
 graph TD
     DFD["Dry Fruit Dispenser (DFD)"]
