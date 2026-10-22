@@ -14,7 +14,7 @@ Design No. | Objective | Score Allocated | justification for the score |
 1 | Safety | 9 | Enclosed hopper structure prevents contamination and pinch hazards. |
   | Ease of use | 7 | Simple push-button interface with direct dispensing per compartment. |
   | Portability | 5 | Lightweight frame and standard footprint allow easy repositioning. |
-  | Use of standard parts | 6 |Uses standard DC geared motors, food-grade transparent containers, and off-the-shelf augers. |
+  | Use of standard parts | 6 | Uses standard DC geared motors, food-grade transparent containers, and off-the-shelf augers. |
   | Cost | 6 | Multiple motors and drivers increase initial assembly cost slightly over models. |
 2 | Safety | 9 | Fully sealed food-safe stainless steel housing with automated cut-off. |
   | Ease of use | 0 | Requires entering specific weight parameters for each individual dispensing cycle. |
