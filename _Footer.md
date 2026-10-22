@@ -1,3 +1,4 @@
+# 4.3 Morphological Chart
 | Sub-Function / Feature | Option 1 | Option 2 | Option 3 | Option 4 |
 | :--- | :--- | :--- | :--- | :--- |
 | **1. Storage & Feeding Mechanism** | Vertical Gravity Feed (Funnel) | Rotating Carousel / Wheel | Horizontal Screw / Spiral Auger | Multi-Chamber Compartments |
