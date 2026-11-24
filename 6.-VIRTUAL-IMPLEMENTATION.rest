@@ -1,0 +1,48 @@
+
+
+
+
+
+
+6.1** 2D sketch**
+
+ 
+6.2 **3D modelling**
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 184946" src="https://github.com/user-attachments/assets/77c7969e-fab2-4103-8cc9-b7bef7b38d88" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185012" src="https://github.com/user-attachments/assets/f6aa6f37-d424-4b92-80d9-0b7b5d430b16" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185032" src="https://github.com/user-attachments/assets/69003e58-0aab-4a93-aaf2-8c8111272d73" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185043" src="https://github.com/user-attachments/assets/2b259266-71c5-41e1-9daa-b8c56ee95a3b" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185054" src="https://github.com/user-attachments/assets/d63c6de5-3329-4e48-b4e6-c2f0028671c7" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185103" src="https://github.com/user-attachments/assets/c366680a-b0e3-431c-955f-aebfc8129a1e" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185128" src="https://github.com/user-attachments/assets/04c6976d-b95a-4a5b-afde-8bec2de0741e" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185148" src="https://github.com/user-attachments/assets/c180a5f9-3d4f-4c68-a23f-90d89d575da6" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-24 185207" src="https://github.com/user-attachments/assets/4598a962-a4cc-402c-a8e3-4059ae230609" />
+
+
+
+
+6.3 **CIRCUIT DRAWING**
+
+<img width="723" height="349" alt="image" src="https://github.com/user-attachments/assets/1d6a675a-7c3a-4ee0-9206-24f77ac1f3ed" />
+
+6.4 **FLOW CHART**
+
+
+<img width="489" height="893" alt="image" alignment="centre" src="https://github.com/user-attachments/assets/5455ecd1-2ab1-49d8-847b-693bcac53237" />
+
+
+
+6.5 **BILL OF MATERIALS(BOM)**
+
+SL NO.|PARTS NAME|NAME OF MATERIALS|SPECIFICATIONS|QTY|FABRICATION|
+------|-----------|----------------|--------------|----|----------|
+1 | Main frame  | Mild steel | As per design | 1 | Cutting, welding|
+2 | Storage containers |  Food-grade acrylic | Separate containers | 4 | Cutting, assembly|
+3 | Dispensing gates | Stainless steel | Sliding gates | 4 | Cutting, bending|
+4 | Servo motors | Electronic component | 5–6V | 4 | Assembly|
+5 | ESP32BOARD |  Electronic component | Microcontroller | 1 | Programming|
+6 | Touchscreen |  Electronic component | Compatible display | 1 | Assembly|
+7 | Load cell with HX711 |  Electronic component | Weight measurement | 1 set | Mounting, wiring|
+8 | Collection tray |  Stainless steel | Removable tray | 1 | Cutting, bending|
+
+
